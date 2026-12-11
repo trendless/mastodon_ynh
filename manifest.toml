@@ -54,7 +54,8 @@ ram.runtime = "500M"
         [resources.sources.main]
         url = "https://github.com/mastodon/mastodon/archive/refs/tags/v4.7.8.tar.gz"
         sha256 = "37085c1d8de7ffbd5217c33e10654f678546d0b937d4d6dcece51c2f6fff9d46"
-        autoupdate.strategy = "latest_github_release"
+        autoupdate.strategy = "latest_github_commit"
+        autoupdate.branch = "stable-4.7"
 
         [resources.sources.redis_migration]
         url = "https://raw.githubusercontent.com/mastodon/redis_namespace_migration/47c6bd9757e7a40f7091b5692d78aef992ea8bf2/rename.rb"
