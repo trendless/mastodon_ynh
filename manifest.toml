@@ -5,7 +5,7 @@ name = "Mastodon"
 description.en = "Libre and federated social network"
 description.fr = "Réseau social libre et fédéré"
 
-version = "2026.12.14~ynh1"
+version = "2026.12.17~ynh1"
 
 maintainers = []
 
@@ -52,8 +52,8 @@ ram.runtime = "500M"
 [resources]
     [resources.sources]
         [resources.sources.main]
-        url = "https://github.com/mastodon/mastodon/archive/a6c2c1a54cfc9cab19f38ae54e8a98142d1d3665.tar.gz"
-        sha256 = "a2c277b3e99dc00e7fbb7e66cb247051226794e410376ca2d1ccd4ec0150b78b"
+        url = "https://github.com/mastodon/mastodon/archive/780d9f0af4b72c84fd0d17a62609887d1582cc4f.tar.gz"
+        sha256 = "3f02c8f9a06aa71786e1e781aaf9f876eef53f4b3f6213c6dd7b40841180c4f5"
         autoupdate.strategy = "latest_github_commit"
         autoupdate.branch = "stable-4.7"
 
